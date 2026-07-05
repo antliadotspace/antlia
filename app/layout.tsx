@@ -39,6 +39,10 @@ export const metadata: Metadata = {
       "Turn concern into source-backed action. Independent civic technology project by Mr. Shiloh Marx.",
     type: "website",
   },
+  // Orynth site-ownership verification
+  other: {
+    "ory-verify": "orynth-dac2fd9789c84c6093d17c9c40859153",
+  },
 };
 
 export default function RootLayout({

@@ -114,6 +114,15 @@ export default function AboutPage() {
                 source-backed civic participation should be accessible to every
                 citizen.
               </p>
+              <a
+                href="https://x.com/ShilohMarxfmnr"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-3.5 py-2 text-sm font-medium text-parchment transition-colors hover:border-gold/40 hover:bg-white/10"
+              >
+                <XIcon className="size-4 text-gold-light" />
+                Follow Mr. Shiloh Marx on X
+              </a>
               <p className="mt-3 text-xs text-parchment/50">
                 An independent civic technology side project by Mr. Shiloh Marx.
               </p>
@@ -145,5 +154,18 @@ export default function AboutPage() {
         </div>
       </section>
     </>
+  );
+}
+
+function XIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={className}
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z" />
+    </svg>
   );
 }
